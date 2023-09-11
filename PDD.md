@@ -8,4 +8,4 @@ Here our work principles:
 * [Altruism Kills](https://www.yegor256.com/2019/12/24/altruism-kills.html)
 * [Happy Boss - False Objective](https://www.yegor256.com/2015/01/26/happy-boss-false-objective.html)
 
-Also read [this](https://www.yegor256.com/2014/04/15/github-guidelines.html), about GitHub guidelines and [this](https://www.yegor256.com/2014/04/12/puzzle-driven-development-by-roles.html) on PDD by roles.
+Also read [this](https://www.yegor256.com/2014/04/15/github-guidelines.html), about GitHub guidelines and [this](https://www.yegor256.com/2014/04/12/puzzle-driven-development-by-roles.html) on how PDD by roles is working.
