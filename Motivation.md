@@ -7,4 +7,7 @@ It's quite inconvenient to check every time whether the new notification appears
 It's also not handy enough to do that using your phone.
 
 
-We are Blamer.io, application for dispatching, interacting, and integrating GitHub notifications to Telegram for extremely remote and distributed GitHub developers.
+We are Blamer.io, application for dispatching, interacting, and integrating GitHub notifications to Telegram.
+
+
+From Microsoft servers to your phones.
