@@ -46,7 +46,7 @@ and other relevant events to facilitate troubleshooting and analysis.
 
 ```text
 Being installed on a test server the system must respond in less than 200ms
-on any request from [Registration](#registration) and [Adding new Tokens](#onboarding-new-tokens).
+on any request from Registration and Adding new Tokens.
 ```
 
 ### Scalability
