@@ -11,21 +11,22 @@
 
 ## Glossary
 
-TBD..
+* Token: A GitHub token, specifically an "access token" or "personal access token," is a security credential that grants a 
+  user or application permission to access and interact with resources on the GitHub platform.
 
 ## Functional Requirements
 
 ### Registration
 
 ```text
-The User registers in Blamer, the System may accept tokens
+The User registers in the System, the System may accept tokens
 from that user.
 ```
 
 ### Onboarding new Tokens
 
 ```text
-The User provides token, the System starts deliver
+The User provides a token, the System starts to deliver
 notifications by that token.
 ```
 
