@@ -12,19 +12,6 @@
 
 TBD..
 
-## Use-Cases
-
-UC1:
-
-
-UC2:
-
-
-UC3:
-
-
-UC4:
-
 ## Functional Requirements
 
 ### Registration
@@ -59,7 +46,7 @@ and other relevant events to facilitate troubleshooting and analysis.
 
 ```text
 Being installed on a test server the system must respond in less than 200ms
-on any request from UC1 and UC2.
+on any request from [Registration](#registration) and [Adding new Tokens](#onboarding-new-tokens).
 ```
 
 ### Scalability
