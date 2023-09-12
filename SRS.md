@@ -2,11 +2,12 @@
 2. [Functional Requirements](#functional-requirements)
    1. [Registration](#registration)
    2. [Onboarding new Tokens](#onboarding-new-tokens)
-   3. [Reading Notifications](#reading-notifications)
 3. [Non-Functional Requirements](#non-functional-requirements)
    1. [Maintainability](#maintainability)
    2. [Testability](#testability)
-   3. [Scalability](#scalability)
+   3. [Traceability](#traceability)
+   4. [Performance](#performance)
+   5. [Scalability](#scalability)
 
 ## Glossary
 
@@ -16,9 +17,17 @@ TBD..
 
 ### Registration
 
+```text
+The User registers in Blamer, the System may accept tokens
+from that user.
+```
+
 ### Onboarding new Tokens
 
-### Reading Notifications
+```text
+The User provides token, the System starts deliver
+notifications by that token.
+```
 
 ## Non-Functional Requirements
 
